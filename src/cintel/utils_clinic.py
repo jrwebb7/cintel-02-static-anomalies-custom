@@ -7,7 +7,8 @@ Shared helper functions for the clinic anomaly-detection domain.
 
 Used by:
 - src/cintel/anomaly_detector.py (cintel-02)
-- app.py
+- src/cintel/app.py
+- src/cintel/adult_clinic.py
 """
 
 from pathlib import Path
@@ -16,7 +17,7 @@ import polars as pl
 
 
 def load_clinic_data(data_file: Path) -> pl.DataFrame:
-    """Read pediatric clinic age/height records from a CSV file."""
+    """Read clinic age and height records from a CSV file."""
     return pl.read_csv(data_file)
 
 

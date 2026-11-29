@@ -1,0 +1,6 @@
+record_id,age_years,height_inches,age_below_minimum,height_below_minimum,height_above_maximum
+A004,17,65,true,false,false
+A008,52,49,false,true,false
+A012,42,88,false,false,true
+A016,16,90,true,false,true
+A018,77,51,false,true,false
