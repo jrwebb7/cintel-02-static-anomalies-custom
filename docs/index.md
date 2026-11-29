@@ -1,6 +1,6 @@
 # Static Anomaly Detection
 
-Continuous Intelligence | Project 02 | Example Report
+Continuous Intelligence | Project 02 | Baseline and Threshold Experiment
 
 ## Overview
 
@@ -33,7 +33,7 @@ Records meeting either condition are saved as anomalies.
 
 ## Results
 
-The example pipeline identified **3 anomalous records**.
+The baseline run identified **3 anomalous records**.
 
 | Age (years) | Height (inches) | Reason           |
 | ----------- | --------------- | ---------------- |
@@ -41,7 +41,24 @@ The example pipeline identified **3 anomalous records**.
 | 10          | 72              | Height threshold |
 | 120         | 66              | Age threshold    |
 
-[View Anomaly Results](https://github.com/jrwebb7/cintel-02-static-anomalies-custom/blob/main/artifacts/anomalies.csv)
+[View Anomaly Results](https://github.com/jrwebb7/cintel-02-static-anomalies-custom/blob/main/artifacts/anomalies_baseline.csv)
+
+## Height cutoff experiment
+
+I raised the inclusive height cutoff from 72 to 73 inches to see how one
+record at the old boundary would affect the result. Both runs used the
+same 22 rows and the age cutoff of 16 years.
+
+I predicted the number of flagged records would drop from three to two,
+because the 72-inch record would fall below the new cutoff.
+
+The output matched the prediction. The record with age 10 and height 72
+inches dropped out. The remaining flags were a height of 95 inches and
+an age of 120 years. The comparison shows how a one-inch increase can
+change which records are reviewed near the cutoff.
+
+[Baseline output](https://github.com/jrwebb7/cintel-02-static-anomalies-custom/blob/main/artifacts/anomalies_baseline.csv) ·
+[Experiment output](https://github.com/jrwebb7/cintel-02-static-anomalies-custom/blob/main/artifacts/anomalies.csv)
 
 ## Interpretation
 

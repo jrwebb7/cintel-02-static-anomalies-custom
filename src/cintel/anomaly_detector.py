@@ -127,8 +127,8 @@ def main() -> None:
     # x is age in years, so 16 is the upper limit for kids
     MAX_REASONABLE_X_VALUE: Final[float] = 16.0
 
-    # y is height in inches, so maybe 6 feet (72 inches) is a reasonable upper limit
-    MAX_REASONABLE_Y_VALUE: Final[float] = 72.0
+    # D2 tests an inclusive height cutoff of 73 inches.
+    MAX_REASONABLE_Y_VALUE: Final[float] = 73.0
 
     LOG.info(f"MAX_REASONABLE_X_VALUE: {MAX_REASONABLE_X_VALUE} in years")
     LOG.info(f"MAX_REASONABLE_Y_VALUE: {MAX_REASONABLE_Y_VALUE} in inches")
