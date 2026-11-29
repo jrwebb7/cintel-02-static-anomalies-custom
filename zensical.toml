@@ -52,7 +52,7 @@
 # ============================================================
 
 [project]
-site_name = "Docs" # CUSTOM: Set the name that appears in the browser tab.
+site_name = "Adult Clinic Record Screening" # CUSTOM: Set the name that appears in the browser tab.
 site_url = "https://jrwebb7.github.io/cintel-02-static-anomalies-custom/"
 repo_url = "https://github.com/jrwebb7/cintel-02-static-anomalies-custom"
 repo_name = "cintel-02-static-anomalies-custom"

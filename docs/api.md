@@ -1,11 +1,9 @@
 # API Reference
 
-This page is auto-generated from Python docstrings.
+This page describes the adult and pediatric screening entry points.
 
----
+::: cintel.adult_clinic
 
 ::: cintel.anomaly_detector
 
----
-
-[◄ Back to 🏠 Home](index.md)
+[Back to the project report](index.md)
