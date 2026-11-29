@@ -1,5 +1,8 @@
 """utils_clinic.py.
 
+Author: James Webb
+Date: 2026-11
+
 Shared helper functions for the clinic anomaly-detection domain.
 
 Used by:
